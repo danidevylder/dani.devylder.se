@@ -1,5 +1,24 @@
+
 ---
-title: "Dani Devylder"
+title: "Dani de Vylder"
+about:
+  template: jolla
+  toc: false
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/danidevylder
+    - icon: envelope
+      text: Email
+      href: mailto:dani@devylder.se
+    - icon: file-earmark-text
+      text: CV
+      href: cv.qmd
 ---
-* **GitHub:** [github.com/danidevylder](https://github.com/danidevylder)
-* **Email:** [dani@devylder.se](mailto:dani@devylder.se)
+
+## About me
+Placeholder
+
+## Education
+* Placeholder
+* Placeholder

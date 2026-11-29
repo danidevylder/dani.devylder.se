@@ -1,16 +1,37 @@
 [
   {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "CV",
+    "section": "",
+    "text": "Placeholder"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Dani de Vylder",
+    "section": "",
+    "text": "Placeholder"
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Dani de Vylder",
+    "section": "",
+    "text": "Placeholder"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Dani de Vylder",
+    "section": "Education",
+    "text": "Education\n\nPlaceholder\nPlaceholder"
+  },
+  {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
     "section": "",
     "text": "About this site"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Dani Devylder",
-    "section": "",
-    "text": "GitHub: github.com/danidevylder\nEmail: dani@devylder.se"
   }
 ]
