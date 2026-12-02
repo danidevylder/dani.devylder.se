@@ -12,9 +12,6 @@ about:
     - icon: github
       text: GitHub
       href: https://github.com/danidevylder
-    - icon: document
-      text: Bachelor's Thesis
-      href: https://lup.lub.lu.se/student-papers/record/9234652
 ---
 
 Hi! I am an economics student located in Malmö/Lund. In June 2026, I graduated from Lund University with a Bachelor's Degree in Philosophy, Politics and Economics with a major in Economics. My main areas of interest are empirical economics, labour economics, and macroeconomics.
