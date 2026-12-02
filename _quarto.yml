@@ -6,6 +6,7 @@ website:
   page-footer:
     left: "Built with Quarto"
     right: "[Source Code](https://github.com/danidevylder/dani.devylder.se)"
+  search: false
   navbar:
     collapse-below: sm
     left:
