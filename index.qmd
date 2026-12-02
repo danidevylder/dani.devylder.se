@@ -1,24 +1,22 @@
-
 ---
 title: "Dani de Vylder"
-about:
-  template: jolla
-  toc: false
+about: 
+  template: solana
   links:
-    - icon: github
-      text: GitHub
-      href: https://github.com/danidevylder
     - icon: envelope
       text: Email
       href: mailto:dani@devylder.se
-    - icon: file-earmark-text
-      text: CV
-      href: cv.qmd
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/danidevylder/
+    - icon: github
+      text: GitHub
+      href: https://github.com/danidevylder
+    - icon: document
+      text: Bachelor's Thesis
+      href: https://lup.lub.lu.se/student-papers/record/9234652
 ---
 
-## About me
-Placeholder
+Hi! I am an economics student located in Malmö/Lund. In June 2026, I graduated from Lund University with a Bachelor's Degree in Philosophy, Politics and Economics with a major in Economics. My main areas of interest are empirical economics, labour economics, and macroeconomics.
 
-## Education
-* Placeholder
-* Placeholder
+During the 2026/2027 academic year, I will be studying mathematics, programming, and mathematical statistics to develop my quantitative abilities in preparation for graduate studies in economics. 

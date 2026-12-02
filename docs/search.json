@@ -2,16 +2,16 @@
   {
     "objectID": "cv.html",
     "href": "cv.html",
-    "title": "CV",
+    "title": "",
     "section": "",
-    "text": "Placeholder"
+    "text": "Download CV (PDF)"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Dani de Vylder",
     "section": "",
-    "text": "Placeholder"
+    "text": "Hi! I am an economics student located in Malmö/Lund. In June 2026, I graduated from Lund University with a Bachelor’s Degree in Philosophy, Politics and Economics with a major in Economics. My main areas of interest are empirical economics, labour economics, and macroeconomics.\nDuring the 2026/2027 academic year, I will be studying mathematics, programming, and mathematical statistics to develop my quantitative abilities in preparation for graduate studies in economics."
   },
   {
     "objectID": "index.html#about-me",
@@ -25,7 +25,7 @@
     "href": "index.html#education",
     "title": "Dani de Vylder",
     "section": "Education",
-    "text": "Education\n\nPlaceholder\nPlaceholder"
+    "text": "Education"
   },
   {
     "objectID": "about.html",
@@ -33,5 +33,12 @@
     "title": "About",
     "section": "",
     "text": "About this site"
+  },
+  {
+    "objectID": "index.html#my-education",
+    "href": "index.html#my-education",
+    "title": "Dani de Vylder",
+    "section": "My Education",
+    "text": "My Education\n\nBachelor’s Programme\nCourses\n\nPractical Philosophy I\nPractical Philosophy II\nPolitical Science I\nEconomics I"
   }
 ]

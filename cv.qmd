@@ -1,5 +1,1 @@
----
-title: "CV"
----
-
-Placeholder 
+[Download CV (PDF)](files/cv_english.pdf){.btn .btn-primary .btn-sm}

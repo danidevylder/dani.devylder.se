@@ -25,3 +25,9 @@ div.sourceCode {
   border-radius: 6px;
   border: 1px solid rgba(128, 128, 128, 0.2);
 }
+
+.navbar-nav .nav-link.active {
+  font-weight: 600;
+  color: #ffffff !important;                // Justera färg om du har ljus navbar
+  border-bottom: 2px solid currentColor;    // Tydlig linje under den aktiva fliken
+}

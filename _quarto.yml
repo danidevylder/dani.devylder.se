@@ -3,18 +3,23 @@ project:
   output-dir: docs
 
 website:
+  page-footer:
+    left: "Built with Quarto"
+    right: "[Source Code](https://github.com/danidevylder/dani.devylder.se)"
   navbar:
+    collapse-below: sm
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: cv.qmd
+        text: CV
+      - href: projects.qmd
+        text: Projects
 
 format:
   html:
     theme:
       - cosmo
-    css: styles.css
-    toc: true
+      - styles.scss
+    toc: false
     page-layout: full
-
-
