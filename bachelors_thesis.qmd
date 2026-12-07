@@ -1,5 +1,0 @@
----
-title: "bachelors_thesis"
-format: html
----
-

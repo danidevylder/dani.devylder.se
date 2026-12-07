@@ -1,18 +1,19 @@
 /*-- scss:defaults --*/
-// Importera rena, professionella Google Fonts
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;600;700&display=swap');
 
-$font-family-sans-serif: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-$font-family-monospace: 'JetBrains Mono', monospace;
+$font-family-sans-serif: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+$font-family-monospace: 'IBM Plex Mono', monospace;
 
-// Dämpad, seriös accentfärg (t.ex. djup skifferblå)
-$primary: #1e3a5f;
-$link-color: #1e3a5f;
+$primary: #1e1f5f;
+$link-color: #1e1f5f;
 
 /*-- scss:rules --*/
-// Lite mer luft runt rubriker och brödtext
 body {
-  line-height: 1.65;
+  line-height: 1.75;
+}
+
+.home-page .about-contents {
+  text-align: left !important;
 }
 
 h1, h2, h3 {
@@ -20,7 +21,6 @@ h1, h2, h3 {
   font-weight: 600;
 }
 
-// Gör kodblocken lite mjukare och mer integrerade
 div.sourceCode {
   border-radius: 6px;
   border: 1px solid rgba(128, 128, 128, 0.2);
@@ -28,6 +28,6 @@ div.sourceCode {
 
 .navbar-nav .nav-link.active {
   font-weight: 600;
-  color: #ffffff !important;                // Justera färg om du har ljus navbar
-  border-bottom: 2px solid currentColor;    // Tydlig linje under den aktiva fliken
+  color: #ffffff !important;               
+  border-bottom: 2px solid currentColor;
 }

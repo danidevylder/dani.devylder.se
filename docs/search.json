@@ -11,7 +11,7 @@
     "href": "index.html",
     "title": "Dani de Vylder",
     "section": "",
-    "text": "Hi! I am an economics student located in Malmö/Lund. In June 2026, I graduated from Lund University with a Bachelor’s Degree in Philosophy, Politics and Economics with a major in Economics. My main areas of interest are empirical economics, labour economics, and macroeconomics.\nDuring the 2026/2027 academic year, I will be studying mathematics, programming, and mathematical statistics to develop my quantitative abilities in preparation for graduate studies in economics."
+    "text": "I am an economics graduate based in southern Sweden. In June 2026, I earned a Bachelor’s degree in Philosophy, Politics and Economics (majoring in Economics) from Lund University. My research interests lie in empirical economics, labour economics, and macroeconomics.\nDuring the 2026/2027 academic year, I am undertaking coursework in mathematics, mathematical statistics, and programming to build a strong quantitative foundation for master level studies in economics."
   },
   {
     "objectID": "index.html#about-me",
@@ -40,5 +40,47 @@
     "title": "Dani de Vylder",
     "section": "My Education",
     "text": "My Education\n\nBachelor’s Programme\nCourses\n\nPractical Philosophy I\nPractical Philosophy II\nPolitical Science I\nEconomics I"
+  },
+  {
+    "objectID": "CV/LICENSE.html",
+    "href": "CV/LICENSE.html",
+    "title": "Licensing",
+    "section": "",
+    "text": "Licensing\nCopyright (c) Mitchell O’Hara-Wild\nThis work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).\nTo view a copy of this licence, visit https://creativecommons.org/licenses/by-sa/4.0/ or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.\nYou are free to:\n\nShare — copy and redistribute the material in any medium or format\nAdapt — remix, transform, and build upon the material for any purpose, even commercially\n\nUnder the following terms:\n\nAttribution — You must give appropriate credit, provide a link to the licence, and indicate if changes were made.\nShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same licence as the original."
+  },
+  {
+    "objectID": "cv.html#download-bachelors-thesis-pdf",
+    "href": "cv.html#download-bachelors-thesis-pdf",
+    "title": "",
+    "section": "Download Bachelor’s Thesis (PDF)",
+    "text": "Download Bachelor’s Thesis (PDF)"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "",
+    "section": "Education",
+    "text": "Education\nLund University — B.Sc. in Philosophy, Politics and Economics (Major: Economics)\n2023 – June 2026\n\nBachelor’s Thesis: Titel på er kandidatuppsats (co-authored with Isak).\nRead full thesis on LUP Student Papers\nSelected Economics Coursework: Econometrics (A), Economic Growth (B), Macroeconomics, Microeconomics.\n\nMathematics & Quantitative Preparation\nAutumn 2026 – Present\n\nUniversity-level Coursework: Single Variable Analysis, Algebra and Vector Geometry."
+  },
+  {
+    "objectID": "cv.html#research-analytical-interests",
+    "href": "cv.html#research-analytical-interests",
+    "title": "",
+    "section": "Research & Analytical Interests",
+    "text": "Research & Analytical Interests\n\nEmpirical Economics, Labour Economics, and Macroeconomics.\nEconometric modeling, causal inference, and reproducible quantitative workflows."
+  },
+  {
+    "objectID": "cv.html#technical-skills",
+    "href": "cv.html#technical-skills",
+    "title": "",
+    "section": "Technical Skills",
+    "text": "Technical Skills\n\n\n\nR\n15 ECTS free-standing coursework\n\n\n\n\nPython\n15 ECTS free-standing coursework\n\n\nStata\nUsed in Bachelor’s thesis and other economics courses"
+  },
+  {
+    "objectID": "cv.html#languages",
+    "href": "cv.html#languages",
+    "title": "",
+    "section": "Languages",
+    "text": "Languages\n\nSwedish: Native\nEnglish: C2"
   }
 ]

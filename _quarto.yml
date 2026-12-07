@@ -14,13 +14,12 @@ website:
         text: Home
       - href: cv.qmd
         text: CV
-      - href: projects.qmd
-        text: Projects
+ #     - href: projects.qmd
+ #       text: Projects
 
 format:
   html:
     theme:
-      - cosmo
-      - styles.scss
+      light: [flatly, styles.scss]
+      dark: [darkly, styles.scss, dark.scss]
     toc: false
-    page-layout: full

@@ -1,5 +1,6 @@
 ---
 title: "Dani de Vylder"
+body-classes: home-page
 about: 
   template: solana
   links:
@@ -9,11 +10,11 @@ about:
     - icon: linkedin
       text: LinkedIn
       href: https://www.linkedin.com/in/danidevylder/
-    - icon: github
-      text: GitHub
-      href: https://github.com/danidevylder
+    - icon: file-earmark-person
+      text: CV
+      href: cv.qmd
 ---
 
-Hi! I am an economics student located in Malmö/Lund. In June 2026, I graduated from Lund University with a Bachelor's Degree in Philosophy, Politics and Economics with a major in Economics. My main areas of interest are empirical economics, labour economics, and macroeconomics.
+I am an economics graduate based in southern Sweden. In June 2026, I earned a Bachelor's degree in Philosophy, Politics and Economics (majoring in Economics) from Lund University. My research interests lie in empirical economics, labour economics, and macroeconomics.
 
-During the 2026/2027 academic year, I will be studying mathematics, programming, and mathematical statistics to develop my quantitative abilities in preparation for graduate studies in economics. 
+During the 2026/2027 academic year, I am undertaking coursework in mathematics, mathematical statistics, and programming to build a strong quantitative foundation for master level studies in economics.

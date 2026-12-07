@@ -1,0 +1,15 @@
+/*-- scss:rules --*/
+body.quarto-dark,
+body.quarto-dark .navbar,
+body.quarto-dark .nav-footer,
+body.quarto-dark .card {
+  background-color: #000000 !important;
+}
+
+body.quarto-dark {
+  color: #e6e6e6;
+}
+
+body.quarto-dark a {
+  color: #8ab4f8;
+}
