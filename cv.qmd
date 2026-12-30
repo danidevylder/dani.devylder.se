@@ -2,6 +2,6 @@
 page-layout: article
 ---
 
-[Download CV (PDF)](files/cv_english.pdf){.btn .btn-primary .btn-sm role="button" target="_blank"}
+[Download CV (PDF)](files/cv_Dani_de_Vylder.pdf){.btn .btn-primary .btn-sm role="button" target="_blank"}
 
 [Download Bachelor's Thesis (PDF)](https://lup.lub.lu.se/student-papers/record/9234652/file/9234659.pdf){.btn .btn-primary .btn-sm role="button" target="_blank"}
